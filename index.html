@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A curated portfolio for presenting design work, process, and selected case studies.">
+    <meta property="og:title" content="Design Work Portfolio">
+    <meta property="og:description" content="Selected brand, product, and interface design work.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/design-workspace.png">
+    <title>Design Work Portfolio</title>
+    <link rel="stylesheet" href="styles.css?v=3">
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary">
+      <a class="brand" href="#top" aria-label="Design portfolio home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Ofer Affias</span>
+      </a>
+      <nav class="nav-links" aria-label="Portfolio sections">
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img src="assets/design-workspace.png" alt="Design workspace with brand boards, interface wireframes, and color samples.">
+        <div class="hero-copy">
+          <p class="eyebrow">Portfolio / Product Design / Visual Systems</p>
+          <h1 id="hero-title">Design work with a clear point of view.</h1>
+          <p>
+            A concise home for selected case studies, visual explorations, design systems,
+            and the thinking behind the work.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button primary" href="#work">View work</a>
+            <a class="button secondary" href="mailto:ofer@affias.me">Start a conversation</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro" aria-label="Portfolio highlights">
+        <div>
+          <span class="stat">08</span>
+          <span>selected projects</span>
+        </div>
+        <div>
+          <span class="stat">04</span>
+          <span>disciplines covered</span>
+        </div>
+        <div>
+          <span class="stat">12+</span>
+          <span>years of design practice</span>
+        </div>
+      </section>
+
+      <section id="work" class="section" aria-labelledby="work-title">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Work</p>
+          <h2 id="work-title">Case studies ready to replace with your real projects.</h2>
+        </div>
+        <div class="work-grid">
+          <article class="work-card">
+            <div class="work-preview preview-one" aria-hidden="true">
+              <span></span>
+            </div>
+            <div class="work-card-copy">
+              <p class="work-type">Product Strategy / UX</p>
+              <h3>Studio Operating System</h3>
+              <p>Reframed a fragmented workflow into a focused dashboard for planning, critique, and delivery.</p>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-preview preview-two" aria-hidden="true">
+              <span></span>
+            </div>
+            <div class="work-card-copy">
+              <p class="work-type">Identity / Art Direction</p>
+              <h3>Independent Culture Platform</h3>
+              <p>Built a flexible visual language for editorial campaigns, events, and membership growth.</p>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-preview preview-three" aria-hidden="true">
+              <span></span>
+            </div>
+            <div class="work-card-copy">
+              <p class="work-type">Design Systems</p>
+              <h3>Commerce Component Library</h3>
+              <p>Created reusable patterns that reduced launch friction across product pages and checkout flows.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="process" class="section process" aria-labelledby="process-title">
+        <div class="section-heading">
+          <p class="eyebrow">Process</p>
+          <h2 id="process-title">Show how the work moves from question to shipped outcome.</h2>
+        </div>
+        <ol class="process-list">
+          <li>
+            <span>01</span>
+            <h3>Frame</h3>
+            <p>Define the audience, constraints, business context, and the decision the design needs to support.</p>
+          </li>
+          <li class="process-featured">
+            <span>02</span>
+            <h3>Make</h3>
+            <p>Turn strategy into high-stakes prototypes, bold visual directions, and systems strong enough to survive critique.</p>
+          </li>
+          <li>
+            <span>03</span>
+            <h3>Launch</h3>
+            <p>Package the final system, document the decisions, and make the work ready for rollout across every touchpoint.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="about" class="section about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">Replace this with a sharp paragraph about your practice.</h2>
+        </div>
+        <p>
+          I design products, brands, and systems for teams that need thoughtful work to become usable, durable,
+          and easy to communicate. This site is structured so each project can grow into a full case study later.
+        </p>
+      </section>
+
+      <section id="contact" class="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Available for selected design collaborations.</h2>
+        </div>
+        <a class="button primary" href="mailto:ofer@affias.me">ofer@affias.me</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="year"></span> Ofer Affias</span>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
